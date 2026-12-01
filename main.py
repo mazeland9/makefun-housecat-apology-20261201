@@ -7,6 +7,11 @@ it -- to /output/entry.txt.
 
 Deterministic (two runs write byte-identical output), standard library only,
 no network.
+
+The joke is built in three beats: a concrete cat-logic excuse (the cup
+was in my sunspot, so the spill was the sun's fault, not mine), a
+half-hearted apology to the keyboard, and the punchline in the final
+words -- "I regret nothing" -- which takes the apology back entirely.
 """
 
 import os
