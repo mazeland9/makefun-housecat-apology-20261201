@@ -12,6 +12,10 @@ The joke is built in three beats: a concrete cat-logic excuse (the cup
 was in my sunspot, so the spill was the sun's fault, not mine), a
 half-hearted apology to the keyboard, and the punchline in the final
 words -- "I regret nothing" -- which takes the apology back entirely.
+
+The voice stays feline throughout: the cat narrates the disaster as
+weather, not wrongdoing, offers the keyboard a compliment instead of an
+apology, and signs off by withdrawing the sorry it never really meant.
 """
 
 import os
